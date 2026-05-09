@@ -1,0 +1,56 @@
+{
+  "appTitle": "टेक जानकारी केंद्र",
+  "technologies": "आईटी तकनीक",
+
+  "flutter": "फ्लटर",
+  "flutterDesc": "फ्लटर से एक ही कोड में मोबाइल, वेब और डेस्कटॉप ऐप बनाए जाते हैं।",
+
+  "python": "पायथन",
+  "pythonDesc": "पायथन AI, डेटा साइंस और ऑटोमेशन में उपयोग होती है।",
+
+  "angular": "एंगुलर",
+  "angularDesc": "एंगुलर से डायनामिक वेब ऐप बनाए जाते हैं।",
+
+  "node": "नोड जेएस",
+  "nodeDesc": "नोड जेएस बैकएंड डेवलपमेंट के लिए उपयोग होता है।",
+
+  "react": "रिएक्ट",
+  "reactDesc": "रिएक्ट यूजर इंटरफेस बनाने के लिए उपयोग होती है।",
+
+  "testing": "टेस्टिंग",
+  "testingDesc": "टेस्टिंग से सॉफ्टवेयर की गुणवत्ता सुनिश्चित होती है।",
+
+  "devops": "डेवऑप्स",
+  "devopsDesc": "डेवऑप्स डेवलपमेंट और ऑपरेशन को जोड़ता है।",
+
+  "additionalInfoTitle": "अतिरिक्त जानकारी",
+  "additionalInfoLine1": "हर तकनीक का संक्षिप्त सार और उपयोग के मामले देखें।",
+  "additionalInfoLine2": "ज़रूरत के हिसाब से खोज और फ़िल्टर का उपयोग करें।",
+  "additionalInfoLine3": "विस्तृत जानकारी के लिए किसी भी कार्ड को खोलें।",
+  "searchHint": "तकनीक खोजें",
+  "clear": "हटाएँ",
+  "resultsLabel": "परिणाम:",
+  "noResults": "कोई परिणाम नहीं मिला।",
+  "filterAll": "सभी",
+  "filterFavorites": "पसंदीदा",
+  "filterMobile": "मोबाइल",
+  "filterFrontend": "फ्रंटएंड",
+  "filterBackend": "बैकएंड",
+  "filterTesting": "टेस्टिंग",
+  "filterDevops": "DevOps",
+  "filterLanguage": "भाषा",
+  "sortBy": "क्रमबद्ध करें",
+  "sortDefault": "डिफॉल्ट",
+  "sortAToZ": "A से Z",
+  "sortZToA": "Z से A",
+  "recentlyViewed": "हाल ही में देखा गया",
+  "addToFavorites": "पसंदीदा में जोड़ें",
+  "removeFromFavorites": "पसंदीदा से हटाएँ",
+
+  "language": "भाषा",
+  "english": "अंग्रेज़ी",
+  "marathi": "मराठी",
+  "hindi": "हिन्दी",
+  "puzzleZone": "पजल ज़ोन",
+  "reset": "रीसेट"
+}

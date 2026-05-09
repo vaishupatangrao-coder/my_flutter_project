@@ -1,0 +1,56 @@
+{
+  "appTitle": "TechInfo Hub",
+  "technologies": "IT Technologies",
+
+  "flutter": "Flutter",
+  "flutterDesc": "Flutter is used to build Android, iOS, Web and Desktop apps using a single codebase.",
+
+  "python": "Python",
+  "pythonDesc": "Python is a powerful programming language used in AI, Data Science, Web and Automation.",
+
+  "angular": "Angular",
+  "angularDesc": "Angular is a frontend framework used to build dynamic web applications.",
+
+  "node": "Node.js",
+  "nodeDesc": "Node.js is used to build fast and scalable backend applications.",
+
+  "react": "React",
+  "reactDesc": "React is a JavaScript library used to build user interfaces.",
+
+  "testing": "Testing",
+  "testingDesc": "Testing ensures software quality using manual and automation testing.",
+
+  "devops": "DevOps",
+  "devopsDesc": "DevOps combines development and operations to deliver software faster.",
+
+  "additionalInfoTitle": "Additional Information",
+  "additionalInfoLine1": "Explore each technology with concise summaries and practical use cases.",
+  "additionalInfoLine2": "Use search and filters to quickly find what you need.",
+  "additionalInfoLine3": "Open any card to read detailed explanations.",
+  "searchHint": "Search technologies",
+  "clear": "Clear",
+  "resultsLabel": "Results:",
+  "noResults": "No results found.",
+  "filterAll": "All",
+  "filterFavorites": "Favorites",
+  "filterMobile": "Mobile",
+  "filterFrontend": "Frontend",
+  "filterBackend": "Backend",
+  "filterTesting": "Testing",
+  "filterDevops": "DevOps",
+  "filterLanguage": "Language",
+  "sortBy": "Sort by",
+  "sortDefault": "Default",
+  "sortAToZ": "A to Z",
+  "sortZToA": "Z to A",
+  "recentlyViewed": "Recently viewed",
+  "addToFavorites": "Add to favorites",
+  "removeFromFavorites": "Remove from favorites",
+
+  "language": "Language",
+  "english": "English",
+  "marathi": "Marathi",
+  "hindi": "Hindi",
+  "puzzleZone": "Puzzle Zone",
+  "reset": "Reset"
+}

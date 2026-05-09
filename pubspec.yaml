@@ -1,0 +1,47 @@
+name: techinfo_hub_app
+description: "TechInfo Hub App"
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  flutter_localizations:
+    sdk: flutter
+
+  intl: ^0.20.2
+  firebase_core: ^4.5.0
+  cloud_firestore: ^6.1.0
+  firebase_auth: ^6.2.0
+  firebase_messaging: ^16.1.2
+  flutter_local_notifications: ^19.4.2
+  url_launcher: ^6.3.1
+  http: ^1.1.1
+  pdf: ^3.12.0
+  printing: ^5.14.0
+  youtube_player_flutter: ^9.1.3
+  youtube_player_iframe: ^5.2.0
+  flutter_inappwebview: ^6.1.5
+  flutter_animate: ^4.5.2
+  speech_to_text: ^7.0.0
+  image_picker: ^1.1.2
+  shared_preferences: ^2.3.5
+  flutter_tts: ^4.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  generate: true   
+  uses-material-design: true
